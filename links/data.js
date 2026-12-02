@@ -3,8 +3,9 @@ const LINK_BUNDLES = [
     category: "Daily Puzzles",
     links: [
       { name: "Wordle", url: "https://www.nytimes.com/games/wordle/index.html", note: "nytimes.com" },
-      { name: "Krillion", url: "https://krillion.today", note: "daily trivia" },
-      { name: "Farflung", url: "https://farflung.app", note: "daily puzzle" },
+      { name: "Krillion", url: "https://krillion.io", note: "daily trivia" },
+      { name: "Crowdict", url: "https://crowdict.com", note: "reverse niche trivia" },
+      { name: "Farflung", url: "https://farflung.game", note: "daily mapping puzzle" },
       { name: "Word Salad", url: "https://wordsalad.online", note: "word grid" },
       { name: "Globle", url: "https://globle-game.com", note: "geography" },
       { name: "GeoGuessr", url: "https://www.geoguessr.com", note: "maps" },

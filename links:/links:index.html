@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Links — Zurich Chhoy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <p class="eyebrow"><a href="../">← Portfolio</a></p>
+      <h1>Personal <em>Links</em></h1>
+    </header>
+
+    <div id="bundles"></div>
+
+    <footer>
+      <span>Edited via git</span>
+      <span>links/data.js</span>
+    </footer>
+  </main>
+
+  <script src="./data.js"></script>
+  <script>
+    const root = document.getElementById("bundles");
+
+    for (const bundle of LINK_BUNDLES) {
+      const section = document.createElement("section");
+
+      const heading = document.createElement("h2");
+      heading.className = "section-title";
+      heading.textContent = bundle.category;
+      section.appendChild(heading);
+
+      const list = document.createElement("ul");
+      list.className = "link-grid";
+
+      for (const item of bundle.links) {
+        const li = document.createElement("li");
+        const a = document.createElement("a");
+        a.className = "link-card";
+        a.href = item.url;
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+
+        const top = document.createElement("span");
+        top.className = "link-name";
+        top.textContent = item.name;
+
+        const arrow = document.createElement("span");
+        arrow.className = "link-arrow";
+        arrow.textContent = "↗";
+        top.appendChild(arrow);
+        a.appendChild(top);
+
+        if (item.note) {
+          const note = document.createElement("span");
+          note.className = "link-note";
+          note.textContent = item.note;
+          a.appendChild(note);
+        }
+
+        li.appendChild(a);
+        list.appendChild(li);
+      }
+
+      section.appendChild(list);
+      root.appendChild(section);
+    }
+  </script>
+</body>
+</html>

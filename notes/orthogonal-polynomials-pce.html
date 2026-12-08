@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Orthogonal Polynomials &amp; Stochastic Moments — Zurich Chhoy</title>
+  <meta name="description" content="Study note on why orthogonal polynomial projections simplify moment computation in Polynomial Chaos Expansions." />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css" />
+  <script src="../theme.js"></script>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div class="header-bar">
+        <p class="eyebrow"><a href="../">&larr; Portfolio</a></p>
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle color theme">Theme</button>
+      </div>
+      <h1>Orthogonal Polynomials &amp; <em>Moments</em></h1>
+      <div class="article-meta">
+        <span>Note 01</span>
+        <span>Applied Mathematics &middot; Uncertainty Quantification</span>
+      </div>
+    </header>
+
+    <article class="prose">
+      <h2>The Core Idea</h2>
+      <p>
+        Standard Monte Carlo estimation converges slowly with sample count, typically at rate O(N<sup>&minus;1/2</sup>). When a physical or numerical model is smooth with respect to random inputs &xi;, expanding the output in polynomials orthogonal with respect to the density of &xi; gives a spectral representation whose coefficients encode moments directly.
+      </p>
+
+      <h2>Why Orthogonality Simplifies Variance</h2>
+      <p>
+        Choose a basis {&Psi;<sub>k</sub>(&xi;)} satisfying E[&Psi;<sub>j</sub>(&xi;) &Psi;<sub>k</sub>(&xi;)] = &gamma;<sub>k</sub> &delta;<sub>jk</sub> with &Psi;<sub>0</sub>(&xi;) = 1. Because cross-terms vanish under expectation:
+      </p>
+
+      <div class="formula">
+        E[u(&xi;)] = c<sub>0</sub> &nbsp;&nbsp;and&nbsp;&nbsp; Var(u(&xi;)) = &Sigma;<sub>k=1..P</sub> &gamma;<sub>k</sub> c<sub>k</sub><sup>2</sup>
+      </div>
+
+      <ul>
+        <li><strong>Hermite polynomials</strong> correspond to Gaussian inputs.</li>
+        <li><strong>Legendre polynomials</strong> correspond to uniform inputs on [&minus;1, 1].</li>
+        <li><strong>Gaussian quadrature</strong> paired with accurate root-finding (e.g., Newton's method on high-degree orthogonal polynomials) integrates projections cleanly when exact analytical integrals are unavailable.</li>
+      </ul>
+
+      <h2>Practical Takeaway</h2>
+      <p>
+        Once coefficients c<sub>k</sub> are computed—and truncation error is checked against known closed-form benchmarks—computing mean, variance, and sensitivity indices becomes algebraic rather than sampling-bound.
+      </p>
+    </article>
+
+    <footer>
+      <a href="../">&larr; Back to Portfolio</a>
+      <a href="../projects/polynomial-chaos.html">Related Project &rarr;</a>
+    </footer>
+  </main>
+</body>
+</html>

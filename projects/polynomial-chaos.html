@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Polynomial Chaos Expansions — Zurich Chhoy</title>
+  <meta name="description" content="Numerical implementation of Polynomial Chaos Expansions in Python using Newton's method and orthogonal polynomial truncation." />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css" />
+  <script src="../theme.js"></script>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div class="header-bar">
+        <p class="eyebrow"><a href="../">&larr; Portfolio</a></p>
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle color theme">Theme</button>
+      </div>
+      <h1>Polynomial Chaos <em>Expansions</em></h1>
+      <div class="article-meta">
+        <span>Project 02</span>
+        <span>Python &middot; Scientific Computing</span>
+        <span>Relative Error &lt; 10<sup>&minus;13</sup></span>
+      </div>
+    </header>
+
+    <article class="prose">
+      <h2>Overview</h2>
+      <p>
+        Designed and implemented a Python numerical solver using Polynomial Chaos Expansions (PCE) to approximate stochastic moments of quantities of interest under parametric uncertainty.
+      </p>
+
+      <h2>Method &amp; Implementation</h2>
+      <ul>
+        <li><strong>Orthogonal polynomial basis:</strong> Represented random outputs in a truncated basis of orthogonal polynomials matched to the underlying input probability measure.</li>
+        <li><strong>Root-finding with Newton's method:</strong> Used Newton iterations to compute accurate polynomial roots and quadrature nodes for numerical integration and projection.</li>
+        <li><strong>Convergence validation:</strong> Benchmarked truncated expansion moments against exact closed-form integrals, verifying spectral convergence down to negligible relative error (&lt; 10<sup>&minus;13</sup>).</li>
+      </ul>
+
+      <div class="formula">
+        u(&xi;) &approx; &Sigma;<sub>k=0..P</sub> c<sub>k</sub> &Psi;<sub>k</sub>(&xi;), &nbsp;&nbsp; E[u] = c<sub>0</sub>, &nbsp;&nbsp; Var(u) = &Sigma;<sub>k=1..P</sub> c<sub>k</sub><sup>2</sup> E[&Psi;<sub>k</sub><sup>2</sup>]
+      </div>
+
+      <h2>Related</h2>
+      <p>
+        Read the companion study note: <a href="../notes/orthogonal-polynomials-pce.html">Orthogonal Polynomials &amp; Stochastic Moments &rarr;</a>
+      </p>
+    </article>
+
+    <footer>
+      <a href="../">&larr; Back to Portfolio</a>
+      <span>Zurich Chhoy</span>
+    </footer>
+  </main>
+</body>
+</html>

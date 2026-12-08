@@ -4,15 +4,26 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Zurich Chhoy</title>
+  <meta name="description" content="Zurich Chhoy — Engineering student at École Polytechnique (X25) studying applied mathematics, probability, optimization, and scientific computing." />
+  <meta property="og:title" content="Zurich Chhoy — Applied Mathematics &amp; Scientific Computing" />
+  <meta property="og:description" content="Engineering student at École Polytechnique (X25) studying applied mathematics, probability, optimization, and scientific computing." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://zurichhh.github.io/" />
+  <meta name="twitter:card" content="summary" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./style.css" />
+  <script src="./theme.js"></script>
 </head>
 <body>
   <main class="container">
     <header>
-      <p class="eyebrow">Applied Mathematics &middot; Palaiseau</p>
+      <div class="header-bar">
+        <p class="eyebrow">Applied Mathematics &middot; Palaiseau</p>
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle color theme">Theme</button>
+      </div>
       <h1>Zurich <em>Chhoy</em></h1>
       <p class="bio">
         Engineering student at École Polytechnique (X25) studying applied mathematics,
@@ -23,7 +34,6 @@
         <a href="https://www.linkedin.com/in/zurich-chhoy" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
         <a href="mailto:zurich.chhoy@polytechnique.edu">Email</a>
         <a href="./cv.pdf" target="_blank" rel="noopener noreferrer">CV ↗</a>
-        <a href="./links/">Links</a>
       </nav>
     </header>
 
@@ -33,22 +43,102 @@
         <li class="entry">
           <span class="entry-meta">01</span>
           <div>
-            <p class="entry-title">
-              3D Launch Vehicle Trajectory Optimization (IKARIS)
-            </p>
+            <a class="entry-title" href="./projects/ikaris.html">
+              3D Launch Vehicle Trajectory Optimization (IKARIS) &rarr;
+            </a>
             <p class="entry-desc">
-              Modeling and optimizing ascent trajectories and aerobraking parameters for heavy-lift launchers in collaboration with Dassault Aviation.
+              Modeled and developed constrained numerical optimization algorithms for heavy-lift ascent trajectories and aerobraking in collaboration with Dassault Aviation, minimizing liftoff propellant mass and reducing thermal flux impact.
             </p>
+            <div class="entry-tags" aria-label="Topics">
+              <span class="tag">Numerical Optimization</span>
+              <span class="tag">Optimal Control</span>
+              <span class="tag">Dassault Aviation</span>
+            </div>
           </div>
         </li>
         <li class="entry">
           <span class="entry-meta">02</span>
           <div>
-            <p class="entry-title">
-              Polynomial Chaos Expansions
-            </p>
+            <a class="entry-title" href="./projects/polynomial-chaos.html">
+              Polynomial Chaos Expansions &rarr;
+            </a>
             <p class="entry-desc">
-              Numerical analysis implementation in Python using Newton's method and orthogonal polynomial truncation for stochastic moment computation.
+              Designed a Python solver using Newton's method and orthogonal polynomial truncation to approximate stochastic moments, validated against closed-form integrals with relative error &lt; 10<sup>&minus;13</sup>.
+            </p>
+            <div class="entry-tags" aria-label="Topics">
+              <span class="tag">Python</span>
+              <span class="tag">Scientific Computing</span>
+              <span class="tag">Rel. Error &lt; 1e-13</span>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="experience-heading">
+      <h2 id="experience-heading" class="section-title">Experience &amp; Honors</h2>
+      <ul class="entry-list">
+        <li class="entry">
+          <span class="entry-meta">2025</span>
+          <div>
+            <p class="entry-title">Independent Mathematics Tutor</p>
+            <p class="entry-desc">
+              Mentored 10+ candidates for the Institut Polytechnique de Paris entrance examination across calculus, linear algebra, probability, and timed problem-solving.
+            </p>
+          </div>
+        </li>
+        <li class="entry">
+          <span class="entry-meta">2023—25</span>
+          <div>
+            <p class="entry-title">Full Merit Scholarship &amp; 4.00 GPA</p>
+            <p class="entry-desc">
+              Awarded a 5-year full merit scholarship at ITC and selected among top-ranking students for placement at École Polytechnique.
+            </p>
+          </div>
+        </li>
+        <li class="entry">
+          <span class="entry-meta">2024</span>
+          <div>
+            <p class="entry-title">ACI Youth Leadership Summit — National Gold Medalist</p>
+            <p class="entry-desc">
+              Led the design of an SDG-aligned waste management framework in Cambodia and competed internationally in Singapore.
+            </p>
+          </div>
+        </li>
+        <li class="entry">
+          <span class="entry-meta">2022</span>
+          <div>
+            <p class="entry-title">National Mathematics Olympiad of Cambodia — 1st Place</p>
+            <p class="entry-desc">
+              National Gold Medalist, Angkor Mathematics Competition Gold Medalist, and Top 4 Outstanding Student in Mathematics (Siem Reap).
+            </p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="notes-heading">
+      <h2 id="notes-heading" class="section-title">Notes</h2>
+      <ul class="entry-list">
+        <li class="entry">
+          <span class="entry-meta">Note 01</span>
+          <div>
+            <a class="entry-title" href="./notes/orthogonal-polynomials-pce.html">
+              Orthogonal Polynomials &amp; Stochastic Moments &rarr;
+            </a>
+            <p class="entry-desc">
+              Why projecting a square-integrable random response onto an orthogonal basis turns mean and variance estimation into simple coefficient sums.
+            </p>
+          </div>
+        </li>
+        <li class="entry">
+          <span class="entry-meta">Note 02</span>
+          <div>
+            <a class="entry-title" href="./notes/constrained-ascent-optimization.html">
+              Problem Structure in Ascent Trajectory Optimization &rarr;
+            </a>
+            <p class="entry-desc">
+              Notes on balancing liftoff propellant mass, atmospheric constraints, and thermal flux limits in numerical optimal control.
             </p>
           </div>
         </li>
@@ -62,7 +152,7 @@
           <span class="entry-meta">2025—</span>
           <div>
             <p class="entry-title">École Polytechnique</p>
-            <p class="entry-desc">Ingénieur Polytechnicien (X25) — Applied Mathematics, Probability, Statistics & Optimization.</p>
+            <p class="entry-desc">Ingénieur Polytechnicien (X25) — Applied Mathematics, Probability, Statistics &amp; Optimization.</p>
           </div>
         </li>
         <li class="entry">
@@ -75,9 +165,26 @@
       </ul>
     </section>
 
+    <section aria-labelledby="toolkit-heading">
+      <h2 id="toolkit-heading" class="section-title">Toolkit</h2>
+      <div class="toolkit-grid">
+        <div class="toolkit-row">
+          <span class="toolkit-label">Programming</span>
+          <span class="toolkit-value">Python &middot; C/C++ &middot; Java (OOP, DSA) &middot; LaTeX &middot; Excel</span>
+        </div>
+        <div class="toolkit-row">
+          <span class="toolkit-label">Languages</span>
+          <span class="toolkit-value">Khmer (native) &middot; English (fluent) &middot; French (advanced) &middot; Japanese &amp; Chinese (basic)</span>
+        </div>
+      </div>
+    </section>
+
     <footer>
       <span>&copy; 2026 Zurich Chhoy</span>
-      <span>Palaiseau, FR</span>
+      <div class="footer-links">
+        <a href="./links/">Bookmarks</a>
+        <span>Palaiseau, FR</span>
+      </div>
     </footer>
   </main>
 </body>

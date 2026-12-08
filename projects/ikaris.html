@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IKARIS Trajectory Optimization — Zurich Chhoy</title>
+  <meta name="description" content="3D Launch Vehicle Trajectory Optimization (IKARIS) — Constrained numerical optimization for heavy-lift ascent trajectories in collaboration with Dassault Aviation." />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css" />
+  <script src="../theme.js"></script>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div class="header-bar">
+        <p class="eyebrow"><a href="../">&larr; Portfolio</a></p>
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle color theme">Theme</button>
+      </div>
+      <h1>3D Launch Vehicle <em>Optimization</em></h1>
+      <div class="article-meta">
+        <span>Project 01</span>
+        <span>IKARIS &middot; Dassault Aviation</span>
+        <span>Numerical Optimization &amp; Optimal Control</span>
+      </div>
+    </header>
+
+    <article class="prose">
+      <h2>Overview</h2>
+      <p>
+        As part of the IKARIS project in collaboration with Dassault Aviation, this work focuses on modeling and optimizing 3D ascent trajectories and aerobraking parameters for heavy-lift launch vehicles subject to physical flight constraints.
+      </p>
+
+      <div class="callout">
+        Implementation details and source files are part of a collaborative academic-industry project and are not publicly hosted.
+      </div>
+
+      <h2>Objectives &amp; Constraints</h2>
+      <ul>
+        <li><strong>Propellant mass minimization:</strong> Reduce liftoff propellant mass required to reach target orbital insertion conditions.</li>
+        <li><strong>Thermal flux reduction:</strong> Shape atmospheric ascent and aerobraking profiles to limit peak thermal load on the vehicle structure.</li>
+        <li><strong>Physical feasibility:</strong> Enforce vehicle dynamics, thrust bounds, aerodynamic load limits, and boundary constraints throughout the 3D trajectory.</li>
+      </ul>
+
+      <h2>Numerical Framing</h2>
+      <p>
+        Constrained ascent problems couple nonlinear rigid-body/point-mass equations of motion with path inequalities during the dense atmospheric phase. Discretizing the state and control histories converts the continuous optimal control problem into a finite-dimensional nonlinear program (NLP), allowing iterative gradient-based solvers to trade propellant savings directly against thermal and structural margins.
+      </p>
+
+      <h2>Related</h2>
+      <p>
+        Read the companion study note: <a href="../notes/constrained-ascent-optimization.html">Problem Structure in Ascent Trajectory Optimization &rarr;</a>
+      </p>
+    </article>
+
+    <footer>
+      <a href="../">&larr; Back to Portfolio</a>
+      <span>Zurich Chhoy</span>
+    </footer>
+  </main>
+</body>
+</html>

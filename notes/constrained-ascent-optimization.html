@@ -9,16 +9,13 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../style.css" />
-  <script src="../theme.js"></script>
+  <link rel="stylesheet" href="../style.css?v=2" />
+  <script src="../theme.js?v=2"></script>
 </head>
 <body>
   <main class="container">
     <header>
-      <div class="header-bar">
-        <p class="eyebrow"><a href="../">&larr; Portfolio</a></p>
-        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle color theme">Theme</button>
-      </div>
+      <p class="eyebrow"><a href="../">&larr; Portfolio</a></p>
       <h1>Ascent Trajectory <em>Structure</em></h1>
       <div class="article-meta">
         <span>Note 02</span>
@@ -46,7 +43,10 @@
 
     <footer>
       <a href="../">&larr; Back to Portfolio</a>
-      <a href="../projects/ikaris.html">Related Project &rarr;</a>
+      <div class="footer-links">
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle color theme">Theme</button>
+        <a href="../projects/ikaris.html">Related Project &rarr;</a>
+      </div>
     </footer>
   </main>
 </body>

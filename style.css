@@ -79,18 +79,6 @@ header {
   margin-bottom: 4.5rem;
 }
 
-.header-bar {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  margin: 0 0 1rem;
-}
-
-.header-bar .eyebrow {
-  margin: 0;
-}
-
 .eyebrow {
   font-family: "JetBrains Mono", ui-monospace, monospace;
   font-size: 0.75rem;
@@ -107,21 +95,16 @@ header {
 .theme-toggle {
   appearance: none;
   background: transparent;
-  border: 1px solid var(--border);
-  border-radius: 999px;
-  color: var(--muted);
-  font-family: "JetBrains Mono", ui-monospace, monospace;
-  font-size: 0.7rem;
-  letter-spacing: 0.04em;
-  padding: 0.25rem 0.65rem;
+  border: 0;
+  padding: 0;
+  color: inherit;
+  font: inherit;
   cursor: pointer;
-  transition: color 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+  transition: color 0.2s ease;
 }
 
 .theme-toggle:hover {
   color: var(--text);
-  border-color: var(--border-hover);
-  background: var(--surface);
 }
 
 h1 {

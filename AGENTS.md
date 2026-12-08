@@ -9,7 +9,7 @@ This is a public GitHub Pages repository (`Zurichhh.github.io`) serving a person
 
 ## Design & Styling Rules
 - Keep visual consistency across `index.html` and `links/index.html` by reusing the tokens and classes in `style.css`.
-- Preserve the existing typography (`Instrument Serif`, `Inter`, `JetBrains Mono`) and automatic dark/light theme support (`@media (prefers-color-scheme: light)` + CSS custom properties in `:root`).
+- Preserve the existing typography (`Newsreader`, `Inter`, `JetBrains Mono`) and automatic dark/light theme support (`@media (prefers-color-scheme: light)` + CSS custom properties in `:root`).
 - Maintain mobile responsiveness (`@media (max-width: 560px)`) and clean semantic landmarks/accessibility attributes (`aria-labelledby`, `aria-label`, `rel="noopener noreferrer"` on external `target="_blank"` links).
 
 ## Repo Hygiene & Privacy
